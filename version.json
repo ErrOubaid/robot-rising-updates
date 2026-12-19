@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/ErrOubaid/robot-rising-updates/releases/download/v1.2.0/RobotRising-v1.2.0.apk",
-  "notes": "Update 2: progression overhaul."
+  "versionCode": 10,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/ErrOubaid/robot-rising-updates/releases/download/v1.2.1/RobotRising-v1.2.1.apk",
+  "notes": "Adds the What's New screen shown after an update."
 }
